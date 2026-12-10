@@ -41,11 +41,11 @@
     {
       "slug": "criacao-de-sites-sao-jose-dos-campos",
       "navLabel": "Criação de sites em SJC",
-      "title": "Criação de Sites em São José dos Campos | Denizio's IA",
-      "description": "Criação de sites e lojas virtuais em São José dos Campos: rápidos, bonitos no celular e prontos para o Google. Peça um orçamento no WhatsApp.",
+      "title": "Criação de Sites e Lojas Virtuais em São José dos Campos",
+      "description": "Criação de sites, desenvolvimento de sites e lojas virtuais em São José dos Campos e região: rápidos no celular, com WhatsApp e prontos para o Google.",
       "eyebrow": "Sites e lojas virtuais · São José dos Campos",
-      "h1": "Criação de sites em São José dos Campos para o seu negócio ser encontrado no Google",
-      "lead": "A Denizio's IA cria sites institucionais e lojas virtuais para negócios de São José dos Campos e região: rápidos, bonitos no celular, com botão de WhatsApp e uma estrutura pronta para aparecer nas buscas.",
+      "h1": "Criação de sites e lojas virtuais em São José dos Campos para o seu negócio ser encontrado no Google",
+      "lead": "A Denizio's IA faz o desenvolvimento de sites institucionais e a criação de lojas virtuais para negócios de São José dos Campos e região: rápidos, bonitos no celular, com botão de WhatsApp e uma estrutura pronta para aparecer nas buscas.",
       "serviceName": "Criação de sites e lojas virtuais",
       "serviceType": "Criação de sites",
       "ctaLabel": "Pedir orçamento do site",
@@ -74,15 +74,42 @@
       ],
       "sections": [
         {
+          "heading": "Desenvolvimento de sites para empresas de São José dos Campos",
+          "paragraphs": [
+            "Fazemos sites institucionais para clínicas, restaurantes, barbearias, salões, pet shops, prestadores de serviço e comércios da cidade. O site apresenta o seu negócio, mostra os serviços, informa como chegar e leva o cliente direto para o seu WhatsApp.",
+            "Em vez de uma página única com tudo misturado, o ideal é ter uma página para cada serviço importante. Assim o Google entende melhor o que você faz e o cliente encontra a resposta que procura."
+          ]
+        },
+        {
+          "heading": "Criação de loja virtual: quando faz sentido",
+          "paragraphs": [
+            "Se você vende produtos, a loja virtual reúne catálogo, pedidos e formas de pagamento em um só lugar. Se o seu negócio é de serviço, ou se você prefere vender pela conversa, muitas vezes um site com vitrine e botão de WhatsApp resolve melhor e custa menos.",
+            "No diagnóstico inicial a gente conversa sobre como você vende hoje e indica o formato mais simples que atende o seu negócio, sem empurrar recurso que você não vai usar."
+          ]
+        },
+        {
           "heading": "Para quais negócios",
           "paragraphs": [
             "Atendemos clínicas e consultórios, restaurantes e lanchonetes, barbearias e salões, pet shops, prestadores de serviço e comércios em São José dos Campos e região. Também trabalhamos de forma remota com empresas de outras cidades."
           ]
         },
         {
+          "heading": "São José dos Campos e Vale do Paraíba",
+          "paragraphs": [
+            "A Denizio's IA é de São José dos Campos e atende empresas daqui e de cidades da região, como Jacareí, Taubaté, Caçapava, Pindamonhangaba, Guaratinguetá, Caraguatatuba, Campos do Jordão e Mogi das Cruzes.",
+            "A conversa e o acompanhamento acontecem por WhatsApp e videochamada, então a distância não atrapalha o projeto."
+          ]
+        },
+        {
+          "heading": "Site e atendimento por IA no WhatsApp",
+          "paragraphs": [
+            "O site pode já nascer conectado a um agente de IA que responde clientes, agenda horários e organiza pedidos no WhatsApp, na linguagem da sua marca. É o que diferencia um site que só mostra informação de um site que ajuda a vender."
+          ]
+        },
+        {
           "heading": "SEO local desde o primeiro dia",
           "paragraphs": [
-            "Para aparecer em buscas como \"criação de sites perto de mim\", o site precisa deixar claro o que você faz, onde atende e como falar com você. Organizamos a página, o texto e os dados técnicos com essa lógica e recomendamos conectar o site ao seu perfil no Google Meu Negócio."
+            "Para aparecer em buscas como \"criação de sites perto de mim\" ou \"criação de sites em São José dos Campos\", o site precisa deixar claro o que você faz, onde atende e como falar com você. Organizamos a página, o texto e os dados técnicos com essa lógica e recomendamos conectar o site ao seu perfil no Google Meu Negócio."
           ]
         },
         {
@@ -95,8 +122,16 @@
       "showSteps": true,
       "faq": [
         {
+          "q": "Quanto custa a criação de um site em São José dos Campos?",
+          "a": "O valor depende do tamanho do projeto: quantidade de páginas, se tem loja virtual e se vai ter atendimento por IA. No diagnóstico inicial entendemos o que você precisa e passamos o orçamento antes de começar."
+        },
+        {
           "q": "Quanto tempo leva para o site ficar pronto?",
           "a": "Depende do tamanho do projeto. No diagnóstico inicial entendemos o que você precisa e combinamos o prazo antes de começar."
+        },
+        {
+          "q": "Vocês fazem loja virtual?",
+          "a": "Fazemos. Para quem vende produtos, montamos catálogo, pedidos e pagamentos. Se o seu negócio é de serviço ou vende pela conversa, indicamos antes se um site com WhatsApp já resolve."
         },
         {
           "q": "O site garante aparecer em primeiro lugar no Google?",
