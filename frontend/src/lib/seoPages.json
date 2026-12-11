@@ -167,7 +167,7 @@
       "slug": "automacao-whatsapp-clinicas",
       "navLabel": "WhatsApp para clínicas",
       "title": "Automação de WhatsApp para Clínicas com IA | Denizio's",
-      "description": "IA no WhatsApp para clínicas e consultórios: agenda consultas, confirma horários e envia lembretes 24h. Atendemos São José dos Campos e região.",
+      "description": "IA no WhatsApp para clínicas e consultórios: agenda consultas, confirma horários e envia lembretes 24h. Atendemos São José dos Campos e Vale do Paraíba.",
       "eyebrow": "Clínicas e consultórios · São José dos Campos",
       "h1": "Automação de WhatsApp com IA para clínicas e consultórios em São José dos Campos",
       "lead": "Uma assistente de IA no WhatsApp que atende pacientes a qualquer hora, agenda consultas, confirma horários e envia lembretes, com a delicadeza de uma recepcionista experiente.",
@@ -205,6 +205,12 @@
           ]
         },
         {
+          "heading": "Para quais clínicas e consultórios",
+          "paragraphs": [
+            "Consultórios médicos e odontológicos, clínicas de estética e dermatologia, fisioterapia, psicologia, nutrição e outros serviços de saúde que vivem de agenda. Serve tanto para o consultório de um único profissional quanto para a clínica com equipe de recepção."
+          ]
+        },
+        {
           "heading": "O que a IA faz e o que continua com a sua equipe",
           "paragraphs": [
             "A IA cuida do que é repetitivo: horários disponíveis, confirmação, remarcação, endereço, convênios aceitos e orientações administrativas. Assuntos clínicos, dúvidas sobre tratamento e casos sensíveis são encaminhados para a equipe. A IA não faz diagnóstico e não substitui o atendimento profissional."
@@ -214,6 +220,18 @@
           "heading": "Cuidado com os dados dos pacientes",
           "paragraphs": [
             "Dados de saúde pedem atenção. Configuramos a automação para coletar só o necessário para o agendamento e conversamos com a clínica sobre boas práticas de privacidade e a LGPD."
+          ]
+        },
+        {
+          "heading": "São José dos Campos e Vale do Paraíba",
+          "paragraphs": [
+            "A Denizio's IA fica em São José dos Campos e atende clínicas e consultórios de Jacareí, Taubaté, Caçapava, Pindamonhangaba, Guaratinguetá, Caraguatatuba, Campos do Jordão e Mogi das Cruzes. A conversa e a configuração são feitas por WhatsApp e videochamada, então a clínica não precisa parar a rotina para implantar."
+          ]
+        },
+        {
+          "heading": "Site e atendimento no WhatsApp trabalhando juntos",
+          "paragraphs": [
+            "Além da automação do WhatsApp, a Denizio's também cria o site da clínica, para o paciente encontrar você no Google e chamar direto no WhatsApp, onde a IA já está pronta para atender."
           ]
         }
       ],
@@ -234,6 +252,18 @@
         {
           "q": "Vocês atendem clínicas fora de São José dos Campos?",
           "a": "Sim. Atendemos São José dos Campos e região e também clínicas de outras cidades, de forma remota."
+        },
+        {
+          "q": "Quanto custa a automação de WhatsApp para clínica?",
+          "a": "O valor depende do que a clínica precisa, como o volume de atendimentos, a integração com a agenda e a quantidade de fluxos. Fazemos um diagnóstico e enviamos um orçamento sob medida."
+        },
+        {
+          "q": "Serve para consultório de um profissional só?",
+          "a": "Sim. Funciona tanto para o consultório de um único profissional quanto para clínicas com mais de um profissional e equipe de recepção."
+        },
+        {
+          "q": "Vocês também criam o site da clínica?",
+          "a": "Sim. Criamos sites e lojas virtuais para empresas de São José dos Campos e região, e o site pode chamar o paciente direto para o atendimento por IA no WhatsApp."
         }
       ],
       "related": [
