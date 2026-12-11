@@ -30,18 +30,22 @@ const PROJECTS = [
     image: "/projetos/post2-painel.png",
     alt: "Painel do aplicativo FlowOps mostrando trabalhos aguardando aprovação, em produção e concluídos",
     desc: "Aplicativo para profissionais enviarem trabalhos e o cliente aprovar. Veja na hora o que está aguardando aprovação, em produção ou concluído.",
-    href: "https://site-flowops.deniziosglobal.com.br/",
-    linkLabel: "Conhecer o FlowOps",
+    links: [
+      { label: "Conhecer o site", href: "https://site-flowops.deniziosglobal.com.br/" },
+      { label: "Abrir o aplicativo", href: "https://flowops.deniziosglobal.com.br/" },
+    ],
   },
   {
     name: "Companheiro de Fé",
     status: "No ar",
     live: true,
-    image: "/projetos/companheiro-de-fe-site.jpg",
+    image: "/projetos/companheiro-de-fe-celular.png",
     alt: "Página inicial do site Companheiro de Fé, com orações, terço e novenas",
     desc: "Site e aplicativo de orações, terço guiado e novenas com Nossa Senhora Aparecida.",
-    href: "https://companheirodefe.com.br/",
-    linkLabel: "Visitar o site",
+    links: [
+      { label: "Visitar o site", href: "https://companheirodefe.com.br/" },
+      { label: "Abrir o aplicativo", href: "https://app.companheirodefe.com.br/" },
+    ],
   },
   {
     name: "BuddyDriver",
@@ -50,8 +54,7 @@ const PROJECTS = [
     image: "/projetos/buddydriver-login.png",
     alt: "Tela de login do aplicativo BuddyDriver, área do motorista",
     desc: "Aplicativo para bares: o cliente escaneia o QR code e pede um motorista que leva ele e o carro para casa.",
-    href: null,
-    linkLabel: null,
+    links: [],
   },
 ];
 
@@ -141,7 +144,7 @@ export const SitesApps = () => {
               className="glass-card rounded-2xl overflow-hidden hover-gold-border flex flex-col"
               data-testid={`project-card-${i}`}
             >
-              <div className="aspect-[4/3] bg-black/40 overflow-hidden">
+              <div className="aspect-[4/5] bg-black/40 overflow-hidden">
                 <img src={p.image} alt={p.alt} loading="lazy" className="w-full h-full object-cover object-top" />
               </div>
               <div className="p-6 flex flex-col flex-1">
@@ -158,16 +161,21 @@ export const SitesApps = () => {
                   </span>
                 </div>
                 <p className="text-sm text-white/60 leading-relaxed flex-1">{p.desc}</p>
-                {p.href && (
-                  <a
-                    href={p.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-5 inline-flex items-center gap-2 text-[#FFD700] font-medium text-sm hover:underline underline-offset-4"
-                    data-testid={`project-link-${i}`}
-                  >
-                    {p.linkLabel} <ExternalLink size={14} />
-                  </a>
+                {p.links.length > 0 && (
+                  <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
+                    {p.links.map((l, j) => (
+                      <a
+                        key={l.href}
+                        href={l.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 text-[#FFD700] font-medium text-sm hover:underline underline-offset-4"
+                        data-testid={`project-link-${i}-${j}`}
+                      >
+                        {l.label} <ExternalLink size={14} />
+                      </a>
+                    ))}
+                  </div>
                 )}
               </div>
             </motion.div>
