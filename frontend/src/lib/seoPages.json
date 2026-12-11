@@ -357,7 +357,7 @@
       "slug": "agente-ia-barbearias",
       "navLabel": "IA para barbearias",
       "title": "Agente de IA para Barbearias no WhatsApp | Denizio's IA",
-      "description": "Agente de IA no WhatsApp para barbearias e salões: agenda horários, envia lembretes e reativa clientes. Atendemos São José dos Campos e região.",
+      "description": "Agente de IA no WhatsApp para barbearias e salões: agenda horários, envia lembretes e reativa clientes. Atendemos São José dos Campos e Vale do Paraíba.",
       "eyebrow": "Barbearias e salões · São José dos Campos",
       "h1": "Agente de IA para barbearias: agenda cheia sem ficar preso ao celular",
       "lead": "Um agente de IA no WhatsApp que responde clientes, marca horários, envia lembretes e chama de volta quem sumiu, para o barbeiro focar no corte.",
@@ -401,9 +401,31 @@
           ]
         },
         {
-          "heading": "Para barbearias, salões e estúdios",
+          "heading": "Para quais negócios de agenda",
           "paragraphs": [
-            "Barbearias, salões de beleza, estúdios de sobrancelha e outros negócios de agenda em São José dos Campos e região, ou de qualquer cidade, com atendimento remoto."
+            "Barbearias, salões de beleza, estúdios de sobrancelha, esmalterias e outros negócios que vivem de horário marcado.",
+            "Serve para quem atende sozinho e para quem tem equipe: o agente responde no WhatsApp enquanto você está com o cliente na cadeira."
+          ]
+        },
+        {
+          "heading": "O que a IA faz e o que continua com você",
+          "paragraphs": [
+            "A IA responde dúvidas sobre serviços e horários de funcionamento, sugere horários livres, confirma o agendamento e envia lembretes. Você define o tom da conversa e quando ela deve passar o atendimento para você.",
+            "O corte, o atendimento na cadeira e as decisões do negócio continuam com você. A IA cuida da parte repetitiva do WhatsApp."
+          ]
+        },
+        {
+          "heading": "São José dos Campos e Vale do Paraíba",
+          "paragraphs": [
+            "A Denizio's IA fica em São José dos Campos e atende negócios da região: Jacareí, Taubaté, Caçapava, Pindamonhangaba, Guaratinguetá, Caraguatatuba, Campos do Jordão e Mogi das Cruzes.",
+            "O trabalho é feito de forma remota, por WhatsApp e videochamada, então também atendemos negócios de outras cidades."
+          ]
+        },
+        {
+          "heading": "Site e atendimento no WhatsApp trabalhando juntos",
+          "paragraphs": [
+            "Quem procura barbearia no Google costuma chegar a um site ou perfil e chamar no WhatsApp. Um site simples com o botão de WhatsApp, junto com o agente de IA, leva o cliente da busca até o horário marcado.",
+            "Além da automação, a Denizio's IA cria sites e páginas para negócios locais."
           ]
         }
       ],
@@ -424,6 +446,18 @@
         {
           "q": "Vocês atendem fora de São José dos Campos?",
           "a": "Sim. Atendemos São José dos Campos e região e também negócios de outras cidades, de forma remota."
+        },
+        {
+          "q": "Quanto custa o agente de IA para barbearia?",
+          "a": "O valor depende do que a sua barbearia precisa. Fazemos uma conversa de diagnóstico e depois um orçamento sob medida, sem preço fixo de tabela."
+        },
+        {
+          "q": "Serve para barbeiro que trabalha sozinho?",
+          "a": "Serve. Quem atende sozinho costuma ser quem mais perde mensagem, porque está com as mãos ocupadas. O agente responde e organiza os horários por você."
+        },
+        {
+          "q": "Vocês também criam o site da barbearia?",
+          "a": "Sim. Além da automação de WhatsApp, criamos sites e páginas para negócios de São José dos Campos e região, conectados ao WhatsApp."
         }
       ],
       "related": [
