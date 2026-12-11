@@ -28,9 +28,9 @@ export const FloatingWhatsApp = () => {
               <div className="bg-[#075E54] text-white px-4 py-3 flex items-center gap-3">
                 <img src={LOGO_URL} alt="" className="w-10 h-10 rounded-full ring-1 ring-[#FFD700]" />
                 <div className="flex-1">
-                  <div className="font-medium text-sm">Denizio&apos;s IA</div>
+                  <div className="font-medium text-sm">Gabrielle</div>
                   <div className="text-[10px] text-white/80 flex items-center gap-1">
-                    <span className="w-1.5 h-1.5 bg-[#25D366] rounded-full" /> respondemos em segundos
+                    <span className="w-1.5 h-1.5 bg-[#25D366] rounded-full" /> assistente virtual da Denizio&apos;s IA
                   </div>
                 </div>
                 <button onClick={() => setOpen(false)} aria-label="Fechar" data-testid="whatsapp-popup-close">
@@ -40,7 +40,7 @@ export const FloatingWhatsApp = () => {
 
               <div className="bg-[#e5ddd5] px-4 py-5">
                 <div className="bg-white rounded-lg rounded-tl-sm p-3 shadow text-[13px] text-neutral-800 max-w-[90%]">
-                  Olá! 👋 Sou a IA da Denizio&apos;s. <br />
+                  Olá! 👋 Sou a Gabrielle, assistente virtual da Denizio&apos;s IA. <br />
                   Como posso te ajudar hoje?
                 </div>
               </div>
