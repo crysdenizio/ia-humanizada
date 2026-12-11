@@ -111,7 +111,7 @@ export const PhoneMockup = ({ autoplay = true, loop = true }) => {
                 className="w-9 h-9 rounded-full object-cover ring-1 ring-[#FFD700]"
               />
               <div className="flex-1">
-                <div className="text-sm font-semibold">Denizio&apos;s IA</div>
+                <div className="text-sm font-semibold">Gabrielle</div>
                 <div className="text-[10px] text-white/80 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 bg-[#25D366] rounded-full" /> online agora
                 </div>
