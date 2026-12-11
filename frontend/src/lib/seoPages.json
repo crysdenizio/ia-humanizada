@@ -273,11 +273,11 @@
         "sobre"
       ]
     },
-    {
+        {
       "slug": "cardapio-digital-restaurantes",
       "navLabel": "Cardápio digital",
       "title": "Cardápio Digital com Pedido no WhatsApp | Denizio's IA",
-      "description": "Cardápio digital com pedido pelo WhatsApp para restaurantes, lanchonetes e delivery em São José dos Campos e região. Fale com a Denizio's IA.",
+      "description": "Cardápio digital com pedido pelo WhatsApp para restaurantes, lanchonetes e delivery. Atendemos São José dos Campos e Vale do Paraíba. Fale com a Denizio's IA.",
       "eyebrow": "Restaurantes e delivery · São José dos Campos",
       "h1": "Cardápio digital com pedido pelo WhatsApp para restaurantes e delivery",
       "lead": "Um cardápio online bonito no celular, com pedido direto pelo WhatsApp, para restaurantes, lanchonetes e deliveries de São José dos Campos e região receberem pedidos sem se enrolar.",
@@ -325,6 +325,27 @@
           "paragraphs": [
             "A Denizio's já desenvolveu sistemas de pedidos por WhatsApp com IA e impressão de comanda para restaurantes, então conhece a rotina de quem vende por delivery."
           ]
+        },
+        {
+          "heading": "O que a IA faz e o que continua com a sua equipe",
+          "paragraphs": [
+            "A IA responde dúvidas frequentes, como horário de funcionamento, endereço e itens do cardápio, e organiza as informações do pedido para a equipe. Você define o que ela pode responder e quando passar o atendimento para uma pessoa.",
+            "A cozinha, o preparo, a entrega e as decisões do negócio continuam com a sua equipe. A IA cuida da parte repetitiva do WhatsApp."
+          ]
+        },
+        {
+          "heading": "São José dos Campos e Vale do Paraíba",
+          "paragraphs": [
+            "A Denizio's IA fica em São José dos Campos e atende restaurantes, lanchonetes e deliveries da região: Jacareí, Taubaté, Caçapava, Pindamonhangaba, Guaratinguetá, Caraguatatuba, Campos do Jordão e Mogi das Cruzes.",
+            "O trabalho é feito de forma remota, por WhatsApp e videochamada, então também atendemos negócios de outras cidades."
+          ]
+        },
+        {
+          "heading": "Site e cardápio digital trabalhando juntos",
+          "paragraphs": [
+            "Quem procura onde pedir costuma chegar pelo Google ou pelo Instagram e abrir o cardápio no celular. Um site simples com o cardápio e o botão de WhatsApp leva o cliente da busca até o pedido.",
+            "Além do cardápio e da automação, a Denizio's IA cria sites e páginas para negócios locais."
+          ]
         }
       ],
       "showSteps": false,
@@ -344,6 +365,18 @@
         {
           "q": "Vocês atendem fora de São José dos Campos?",
           "a": "Sim. Atendemos São José dos Campos e região e também restaurantes de outras cidades, de forma remota."
+        },
+        {
+          "q": "Quanto custa o cardápio digital com pedido pelo WhatsApp?",
+          "a": "O valor depende do que o seu restaurante precisa, como o tamanho do cardápio e se vai ter atendimento por IA ou integração. Fazemos uma conversa de diagnóstico e depois um orçamento sob medida, sem preço fixo de tabela."
+        },
+        {
+          "q": "Serve para restaurante pequeno ou quem vende só por delivery?",
+          "a": "Serve. Lanchonetes, marmitarias e deliveries pequenos costumam ser os que mais perdem tempo anotando pedido na mão. O cardápio digital e o WhatsApp organizado ajudam nisso."
+        },
+        {
+          "q": "Vocês também criam o site do restaurante?",
+          "a": "Sim. Além do cardápio digital e da automação de WhatsApp, criamos sites e lojas virtuais para negócios de São José dos Campos e região, conectados ao WhatsApp."
         }
       ],
       "related": [
@@ -353,7 +386,7 @@
         "sobre"
       ]
     },
-    {
+{
       "slug": "agente-ia-barbearias",
       "navLabel": "IA para barbearias",
       "title": "Agente de IA para Barbearias no WhatsApp | Denizio's IA",
